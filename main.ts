@@ -1,7 +1,7 @@
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "I'm at three percent because you checked the weather over and over and never put shoes on.";
+  "I'm at three percent because you kept checking the weather app without ever putting shoes on.";
 
 const wordCount = line.split(/\s+/).filter((w) => w.length > 0).length;
 if (line.length > 200) {
